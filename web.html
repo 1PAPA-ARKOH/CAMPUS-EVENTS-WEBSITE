@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knust </title>
+    <link rel="stylesheet" href="web.css">
+</head>
+<body >
+    <div class="header">COVER PAGE - PROJECT DOCUMENTATION</div>
+    <div class="content">
+        <img class="calender-picture " src="OIP.webp" alt="">
+        KNUST Event Hub
+        <br>
+    </div>
+    <div class="container ">
+        <p class="web">------BIT 293 -- WEB BASED CONCEPTS AND TECHNOLOGIES</p>
+            <h1 class="Knust-Event"><span class="underline-k">K</span>NUST Event <span class="hub">Hub</span>
+              <p class="Campus">Campus Events Platform - UI/UX Design Documentation </p></h1>
+    </div>
+    <hr class="hr1">
+    <br>
+
+    <section class="meta-section">
+    <div class="meta-grid">
+    <div class="meta-item">
+      <span class="meta-label">Course</span>
+      <span class="meta-value">BIT 293</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-label">Group</span>
+      <span class="meta-value">Group 20</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-label">Supervisor</span>
+      <span class="meta-value">Dr. Linda Amoako Banning</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-label">Date</span>
+      <span class="meta-value">March 2026</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-label">Institution</span>
+      <span class="meta-value">KNUST, Kumasi</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-label">Document Type</span>
+      <span class="meta-value">Wireframe Screens</span>
+    </div>
+  </div>
+</section>    
+    
+    <br>
+    <!--<hr class="hr3">-->
+    <bottom>
+        <div class="left">
+            <div class="logo">
+                <img class="img" src="OIP.webp" alt="">
+            </div>
+            <div class="title">
+                <h1>KNUST Event Hub</h1>
+                <p>Every Event on Campus. One Place</p>
+            </div>
+        </div>
+
+        <div class="right">
+            <h2>BIT 293 &mdash; Web Based Concepts and Technologies</h2>
+            <p>Group 20 &#8226; Dr.Linda Amoako Banning   &#8226; KNUST  &#8226; 2026</p>
+        </div>
+    </bottom>
+    <hr class="hr">
+    <hr class="hr2">
+    <div class="div-screen">
+    <P class="screen">SCREEN 01 &mdash;  HOMEPAGE</P>
+    </div>
+    <hr class="hr4">
+    <header class="navbar">
+        <div class="logo-section">
+            <div class="icon">
+            <img class="pic" src="OIP.webp" alt="calenda picture">
+            <h1>KNUST Event Hub</h1>
+        </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Events</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr class="hr5">
+    
+    <section class="hero">
+        <div class="hero-left">
+        <p class="campus-event-platform">&mdash;  CAMPUS EVENTS PLATFORM</p>
+        <div class="campus-div">
+        <h1 class="campus-event">Every Event On Campus. <span class="one-place"> One Place</span></h1>
+        </div>
+
+        <div class="message">
+        <p>Stop missing out on what's happening at KNUST. Society events, cultural shows, and tournamnets &mdash; all listed, categorised, and easy to find.</p>
+        </div>
+
+        <button class="browse">Browse All Events</button>
+        </div>
+
+        <div class="event-card">
+            <p class="next">NEXT EVENT</p>
+            <h3>Independence Hall Day Celebration</h3>
+
+            <div class="countdown">
+               <span class="countdown__num" id="cd-h">04</span>
+               <span class="countdown__sep">:</span>
+                <span class="countdown__num" id="cd-m">08</span>
+               <span class="countdown__sep">:</span>
+               <span class="countdown__num" id="cd-s">22</span>
+              </div>
+                <p class="location">
+                    Independence Hall, KNUST - 6 March 2026
+                </p>
+            </div>
+        </div>
+    </section>
+    <!--Coming Up Bar-->
+    <div class="coming">
+        <span class="coming-label">COMING UP</span>
+        <span class="hall-day">
+            Independence Hall Day Celebration
+        </span>
+        <span class="independence-hall">
+            6 March 2026 &#8226; Independence Hall, KNUST
+        </span>
+        <span class="timer" id="strip-timer">
+            04 : 08 : 22
+        </span>
+
+        <button class="view-btn">View Events</button>
+    </div>
+    <section class="events-section">
+        <div class="events-header ">
+            <h2>Upcoming Events</h2>
+            <a href="#" class="events-header__viewall">View All</a>
+        </div>
+        <div class="filter-tabs">
+            <button class="filter-tab"  onclick="filterEvents('all', this)" >All</button>
+            <button class="filter-tab"  onclick="filterEvents('sports', this)">Sports</button>
+            <button class="filter-tab"  onclick="filterEvents('academic', this)">Academic</button>
+            <button class="filter-tab"  onclick="filterEvents('cultural', this)">Cultural</button>
+            <button class="filter-tab"  onclick="filterEvents('religious', this)">Religious</button>
+            <button class="filter-tab"  onclick="filterEvents('general', this)">General</button>
+        </div>
+        <div class="event-grid" id="event-grid">
+            <!--Card 1-->
+            <article class="event-cardd" data-category="cultural">
+                <div class="event-card__thumb event-card__thumb--c1">
+                    <div class="event-card__date-badge">
+                    <div class="event-card__date-num">06</div>
+                    <div class="event-card__date-mon">Mar</div>
+                    </div>
+                </div>
+                <div class="event-card__body">
+                    <span class="event-card__tag tag--cultural">Cultural</span>
+                    <h3 class="event-card__title">Independence Hall Day Celebration</h3>
+                    <p class="event-card__meta">6 March 2026</p>
+                    <p class="event-card__meta">Independence Hall, KNUST</p>
+                    <div class="event-card__footer">
+                        <span class="event-card__time">All Day</span>
+                        <button class="btn-details">Details</button>
+                    </div>
+                </div>
+            </article>
+
+              <!-- Card 2 -->
+    <article class="event-cardd" data-category="academic">
+      <div class="event-card__thumb event-card__thumb--c2">
+        <div class="event-card__date-badge">
+          <div class="event-card__date-num">07</div>
+          <div class="event-card__date-mon">Mar</div>
+        </div>
+      </div>
+      <div class="event-card__body">
+        <span class="event-card__tag tag--academic">Academic</span>
+        <h3 class="event-card__title">CS Society Software Fix-It Session</h3>
+        <p class="event-card__meta">7 March 2026</p>
+        <p class="event-card__meta">Computer Science Dept., KNUST</p>
+        <div class="event-card__footer">
+          <span class="event-card__time">10:00 AM - 5:00 PM</span>
+          <button class="btn-details">Details</button>
+        </div>
+      </div>
+    </article>
+
+     <!-- Card 3 -->
+    <article class="event-cardd" data-category="religious">
+      <div class="event-card__thumb event-card__thumb--c3">
+        <div class="event-card__date-badge">
+          <div class="event-card__date-num">08</div>
+          <div class="event-card__date-mon">Mar</div>
+        </div>
+      </div>
+      <div class="event-card__body">
+        <span class="event-card__tag tag--religious">Religious</span>
+        <h3 class="event-card__title">PENSA KNUST Young Professionals Service</h3>
+        <p class="event-card__meta">8 March 2026</p>
+        <p class="event-card__meta">KNUST Campus</p>
+        <div class="event-card__footer">
+          <span class="event-card__time">7:30 AM - 10:00 AM</span>
+          <button class="btn-details">Details</button>
+        </div>
+      </div>
+    </article>
+
+     <!-- Card 4 -->
+    <article class="event-cardd" data-category="sports">
+      <div class="event-card__thumb event-card__thumb--c4">
+        <div class="event-card__date-badge">
+          <div class="event-card__date-num">14</div>
+          <div class="event-card__date-mon">Mar</div>
+        </div>
+      </div>
+      <div class="event-card__body">
+        <span class="event-card__tag tag--sports">Sports</span>
+        <h3 class="event-card__title">Computer Science Society Games</h3>
+        <p class="event-card__meta">14 March 2026</p>
+        <p class="event-card__meta">Paa Joe Stadium, KNUST</p>
+        <div class="event-card__footer">
+          <span class="event-card__time">7:00 AM - 4:00 PM</span>
+          <button class="btn-details">Details</button>
+        </div>
+      </div>
+    </article>
+
+      <!-- Card 5 -->
+    <article class="event-cardd" data-category="cultural">
+      <div class="event-card__thumb event-card__thumb--c5">
+        <div class="event-card__date-badge">
+          <div class="event-card__date-num">22</div>
+          <div class="event-card__date-mon">Mar</div>
+        </div>
+      </div>
+      <div class="event-card__body">
+        <span class="event-card__tag tag--cultural">Cultural</span>
+        <h3 class="event-card__title">KNUST Cultural Night 2026</h3>
+        <p class="event-card__meta">22 March 2026</p>
+        <p class="event-card__meta">Great Hall, KNUST</p>
+        <div class="event-card__footer">
+          <span class="event-card__time">7:00 PM</span>
+          <button class="btn-details">Details</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 6 -->
+    <article class="event-cardd" data-category="sports">
+      <div class="event-card__thumb event-card__thumb--c6">
+        <div class="event-card__date-badge">
+          <div class="event-card__date-num">28</div>
+          <div class="event-card__date-mon">Mar</div>
+        </div>
+      </div>
+      <div class="event-card__body">
+        <span class="event-card__tag tag--sports">Sports</span>
+        <h3 class="event-card__title">Inter-Faculty Football Finals</h3>
+        <p class="event-card__meta">28 March 2026</p>
+        <p class="event-card__meta">Paa Joe Stadium, KNUST</p>
+        <div class="event-card__footer">
+          <span class="event-card__time">3:00 PM</span>
+          <button class="btn-details">Details</button>
+        </div>
+      </div>
+    </article>
+    </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__grid">
+            <div>
+                <p class="knust__name">KNUST Event Hub</p>
+                <p class="footer__brand-desc">A centralised campus events platform for KNUST students. Never miss what matters on campus.</p>
+            </div>
+            <div>
+            <p class="footer__col-title">Quick Links</p>
+            <ul class="footer__col-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">All Events</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+            </div>
+        <div>
+            <p class="footer__col-title">Categories</p>
+            <ul class="footer__col-links">
+                <li><a href="#">Sports</a></li>
+                <li><a href="#">Academic</a></li>
+                <li><a href="#">Cultural</a></li>
+                <li><a href="#">Religious</a></li>
+                <li><a href="#">General</a></li>
+            </ul>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copy">&#169; 2026 KNUST Event Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="legend">
+    <div class="legend__inner">
+        <div class="legend__item"><div class="legend__num">1</div><div class="legend__text"><strong>Navigation</strong><span>Fixed top nav. Active link in gold.</span></div></div>
+        <div class="legend__item"><div class="legend__num">2</div><div class="legend__text"><strong>Hero + Countdown</strong><span>Live countdown to next event.</span></div></div>
+        <div class="legend__item"><div class="legend__num">3</div><div class="legend__text"><strong>Coming Up Strip</strong><span>Highlights the closest event.</span></div></div>
+        <div class="legend__item"><div class="legend__num">4</div><div class="legend__text"><strong>Category Filters</strong><span>JS filters 6-card grid on click.</span></div></div>
+        <div class="legend__item"><div class="legend__num">5</div><div class="legend__text"><strong>Event Cards</strong><span>Date badge, category, title, CTA.</span></div></div>
+    </div>
+    </div>
+
+    <section class="browse__campus">
+        <div class="campus__event-div">
+            <p class="all__events">&mdash; ALL EVENTS </p>
+            <h1 class="browse__campus-events">Browse <span>Campus</span> Event </h1>
+            <p class="upcoming__events__message">All upcoming events at KNUST, sorted by date </p>
+            </div>
+            <div class="date__06">
+                <div class="page-header__count-num">06</div>
+                <div class="page-header__count-label">Upcoming Events</div>
+            </div>
+            </section>
+
+            <!-- SEARCH + SORT -->
+<div class="controls-bar">
+  <div class="search-box">
+    <span class="search-icon">🔍</span>
+    <input class="search" type="text" id="search-input" placeholder="Search events, venues, cat..." oninput="applyFilters()"/>
+  </div>
+  <button class="sort-btn" onclick="toggleSort()">Sort by: <span id="sort-label">Date</span> ▾</button>
+</div>
+
+<!-- FILTER PILLS -->
+<div class="filter-bar">
+  <button class="filter-pill" onclick="setFilter('all',this)">All (6)</button>
+  <button class="filter-pill" onclick="setFilter('sports',this)">Sports (2)</button>
+  <button class="filter-pill" onclick="setFilter('academic',this)">Academic (1)</button>
+  <button class="filter-pill" onclick="setFilter('cultural',this)">Cultural (2)</button>
+  <button class="filter-pill" onclick="setFilter('religious',this)">Religious (1)</button>
+  <button class="filter-pill" onclick="setFilter('general',this)">General (0)</button>
+</div>
+
+<!-- RESULTS INFO -->
+<div class="results-info">
+  <p>Showing <strong id="result-count">6 events</strong> — March 2026</p>
+</div>
+
+<!-- EVENT LIST -->
+<div class="event-list" id="event-list">
+
+  <div class="event-row" data-category="cultural" data-title="Independence Hall Day Celebration">
+     <div class="event-row__date event-row__date--cultural">
+      <div class="event-row__date-num">06</div>
+      <div class="event-row__date-mon">Mar</div>
+    </div>
+    <div class="event-row__body">
+      <span class="event-row__tag tag--cultural">Cultural</span>
+      <h3 class="event-row__title">Independence Hall Day Celebration</h3>
+     <div class="event-row__meta">
+      <span> 6 March 2026</span>
+        <span> All Day</span>
+        <span> Independence Hall, KNUST</span>
+      </div>
+    </div>
+
+    <div class="event-row__actions">
+      <button class="btn--view">View Details</button>
+      <button class="btn--save">Save Event</button>
+    </div>
+  </div>
+
+  <div class="event-row" data-category="academic" data-title="CS Society Software Fix-It Session">
+    <div class="event-row__date event-row__date--academic">
+      <div class="event-row__date-num">07</div>
+      <div class="event-row__date-mon">Mar</div>
+    </div>
+    <div class="event-row__body">
+      <span class="event-row__tag tag--academic">Academic</span>
+      <h3 class="event-row__title">CS Society Software Fix-It Session</h3>
+      <div class="event-row__meta">
+        <span> 7 March 2026</span>
+        <span> 10:00 AM - 5:00 PM</span>
+        <span> Computer Science Dept., KNUST</span>
+      </div>
+    </div>
+    <div class="event-row__actions">
+      <button class="btn--view">View Details</button>
+      <button class="btn--save">Save Event</button>
+    </div>
+  </div>
+
+   <div class="event-row" data-category="religious" data-title="PENSA KNUST Young Professionals Service">
+    <div class="event-row__date event-row__date--religious">
+      <div class="event-row__date-num">08</div>
+      <div class="event-row__date-mon">Mar</div>
+    </div>
+    <div class="event-row__body">
+      <span class="event-row__tag tag--religious">Religious</span>
+      <h3 class="event-row__title">PENSA KNUST Young Professionals Service</h3>
+      <div class="event-row__meta">
+        <span> 8 March 2026</span>
+        <span> 7:30 AM - 10:00 AM</span>
+        <span> KNUST Campus</span>
+      </div>
+    </div>
+    <div class="event-row__actions">
+      <button class="btn--view">View Details</button>
+      <button class="btn--save">Save Event</button>
+    </div>
+  </div>
+
+      <div class="event-row" data-category="sports" data-title="Computer Science Society Games">
+    <div class="event-row__date event-row__date--sports">
+      <div class="event-row__date-num">14</div>
+      <div class="event-row__date-mon">Mar</div>
+    </div>
+    <div class="event-row__body">
+      <span class="event-row__tag tag--sports">Sports</span>
+      <h3 class="event-row__title">Computer Science Society Games</h3>
+      <div class="event-row__meta">
+        <span> 14 March 2026</span>
+        <span> 7:00 AM - 4:00 PM</span>
+        <span> Paa Joe Stadium, KNUST</span>
+      </div>
+    </div>
+    <div class="event-row__actions">
+      <button class="btn--view">View Details</button>
+      <button class="btn--save">Save Event</button>
+    </div>
+  </div>
+
+   <div class="event-row" data-category="cultural" data-title="KNUST Cultural Night 2026">
+    <div class="event-row__date event-row__date--cultural2">
+      <div class="event-row__date-num">22</div>
+      <div class="event-row__date-mon">Mar</div>
+    </div>
+    <div class="event-row__body">
+      <span class="event-row__tag tag--cultural">Cultural</span>
+      <h3 class="event-row__title">KNUST Cultural Night 2026</h3>
+      <div class="event-row__meta">
+        <span> 22 March 2026</span>
+        <span> 7:00 PM</span>
+        <span> Great Hall, KNUST</span>
+      </div>
+    </div>
+    <div class="event-row__actions">
+      <button class="btn--view">View Details</button>
+      <button class="btn--save">Save Event</button>
+    </div>
+  </div>
+
+  <div class="event-row" data-category="sports" data-title="Inter-Faculty Football Finals">
+    <div class="event-row__date event-row__date--sports2">
+      <div class="event-row__date-num">28</div>
+      <div class="event-row__date-mon">Mar</div>
+    </div>
+    <div class="event-row__body">
+      <span class="event-row__tag tag--sports">Sports</span>
+      <h3 class="event-row__title">Inter-Faculty Football Finals</h3>
+      <div class="event-row__meta">
+        <span> 28 March 2026</span>
+        <span> 3:00 PM</span>
+        <span> Paa Joe Stadium, KNUST</span>
+      </div>
+    </div>
+    <div class="event-row__actions">
+      <button class="btn--view">View Details</button>
+      <button class="btn--save">Save Event</button>
+    </div>
+  </div>
+
+</div>
+  
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__grid">
+    <div>
+      <p class="knust__name">KNUST Event Hub</p>
+      <p class="footer__brand-desc">A centralised campus events platform for KNUST students. Never miss what matters on campus.</p>
+    </div>
+    <div>
+      <p class="footer__col-title">Quick Links</p>
+      <ul class="footer__col-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">All Events</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__col-title">Categories</p>
+      <ul class="footer__col-links">
+        <li><a href="#">Sports</a></li>
+        <li><a href="#">Academic</a></li>
+        <li><a href="#">Cultural</a></li>
+        <li><a href="#">Religious</a></li>
+        <li><a href="#">General</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p class="footer__copy">© 2026 KNUST Event Hub. All rights reserved.</p>
+    <p class="footer__credit">Group 20 · BIT 293 · Dr. Linda Amoako Banning</p>
+  </div>
+</footer>
+
+  <!-- LEGEND -->
+<div class="legend">
+  <div class="legend__inner">
+    <div class="legend__item"><div class="legend__num">1</div><div class="legend__text"><strong>Page Header</strong><span>Shows total event count. Active nav link highlights "Events".</span></div></div>
+    <div class="legend__item"><div class="legend__num">2</div><div class="legend__text"><strong>Search Bar</strong><span>Filters list in real-time by event name or venue.</span></div></div>
+    <div class="legend__item"><div class="legend__num">3</div><div class="legend__text"><strong>Sort & Filter</strong><span>Sort by date. Category pills with counts filter the list.</span></div></div>
+    <div class="legend__item"><div class="legend__num">4</div><div class="legend__text"><strong>List Rows</strong><span>Each row shows date badge, category, title, time and venue.</span></div></div>
+    <div class="legend__item"><div class="legend__num">5</div><div class="legend__text"><strong>Actions</strong><span>View Details links to event detail page. Save stores the event.</span></div></div>
+  </div>
+</div>
+    <script src="web.js"></script>
+    </body>
+</html>
